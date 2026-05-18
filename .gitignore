@@ -1,0 +1,29 @@
+# User data
+clipboard.db
+clipboard.db-*
+images/
+test_*.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# EXE outputs (use GitHub Releases for these)
+*.exe
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Claude
+.claude/
